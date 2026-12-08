@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Sonpaorong M. — AI Engineer and Software Developer. GraphRAG, agent memory and production LLM systems.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#464646"/>
+      <stop offset="1" stop-color="#2e2e2e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="340" rx="24" fill="url(#bg)"/>
+
+  <!-- faint grid of plus marks, echoing the portfolio background -->
+  <g stroke="#8A8C8F" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round">
+    <path d="M60 40h8M64 36v8M140 40h8M144 36v8M220 40h8M224 36v8M300 40h8M304 36v8M380 40h8M384 36v8M460 40h8M464 36v8M540 40h8M544 36v8M620 40h8M624 36v8M700 40h8M704 36v8"/>
+    <path d="M60 300h8M64 296v8M140 300h8M144 296v8M220 300h8M224 296v8M300 300h8M304 296v8M380 300h8M384 296v8M460 300h8M464 296v8M540 300h8M544 296v8M620 300h8M624 296v8M700 300h8M704 296v8"/>
+  </g>
+
+  <!-- text -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="102" fill="#C4E326" font-size="17" font-weight="700" letter-spacing="3">AI ENGINEER  ·  SOFTWARE DEVELOPER</text>
+    <text x="62" y="186" fill="#ffffff" font-size="88" font-weight="700" letter-spacing="-3">Sonpaorong M.</text>
+    <text x="64" y="232" fill="#EBECEE" font-size="27" font-weight="500">GraphRAG  ·  agent memory  ·  production LLM systems</text>
+    <rect x="64" y="258" width="470" height="38" rx="19" fill="#C4E326"/>
+    <text x="84" y="283" fill="#3D3D3D" font-size="18" font-weight="700">Context is for thinking. Memory is for later.</text>
+  </g>
+
+  <!-- knowledge-graph motif: a hub with five connected nodes -->
+  <g>
+    <g stroke="#8A8C8F" stroke-opacity="0.55" stroke-width="2" fill="none">
+      <path d="M990 170L990 52"/>
+      <path d="M990 170L1102 133"/>
+      <path d="M990 170L1059 265"/>
+      <path d="M990 170L921 265"/>
+      <path d="M990 170L878 133"/>
+      <path d="M990 52L1102 133L1059 265L921 265L878 133Z" stroke-opacity="0.25" stroke-dasharray="4 6"/>
+    </g>
+
+    <circle cx="990" cy="170" r="50" fill="none" stroke="#C4E326" stroke-opacity="0.35" stroke-width="2">
+      <animate attributeName="r" values="46;58;46" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.5;0.05;0.5" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="990" cy="170" r="34" fill="#C4E326"/>
+    <circle cx="990" cy="170" r="12" fill="#3D3D3D"/>
+
+    <g fill="#3D3D3D" stroke="#C4E326" stroke-width="3">
+      <circle cx="990" cy="52" r="15"/>
+      <circle cx="1102" cy="133" r="15"/>
+      <circle cx="1059" cy="265" r="15"/>
+      <circle cx="921" cy="265" r="15"/>
+      <circle cx="878" cy="133" r="15"/>
+    </g>
+
+    <!-- data moving along the edges -->
+    <g fill="#C4E326" stroke="#3D3D3D" stroke-width="1.5">
+      <circle r="5"><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite" path="M990 170L990 52"/></circle>
+      <circle r="5"><animateMotion dur="3.2s" begin="-0.64s" repeatCount="indefinite" path="M990 170L1102 133"/></circle>
+      <circle r="5"><animateMotion dur="3.2s" begin="-1.28s" repeatCount="indefinite" path="M990 170L1059 265"/></circle>
+      <circle r="5"><animateMotion dur="3.2s" begin="-1.92s" repeatCount="indefinite" path="M990 170L921 265"/></circle>
+      <circle r="5"><animateMotion dur="3.2s" begin="-2.56s" repeatCount="indefinite" path="M990 170L878 133"/></circle>
+    </g>
+  </g>
+</svg>
