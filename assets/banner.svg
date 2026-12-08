@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Sonpaorong M. — AI Engineer and Software Developer. GraphRAG, agent memory and production LLM systems.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Sonpaorong M. — AI Engineer and Software Developer. AI systems, from the agent loop to the GPU.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#464646"/>
@@ -16,11 +16,9 @@
 
   <!-- text -->
   <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="64" y="102" fill="#C4E326" font-size="17" font-weight="700" letter-spacing="3">AI ENGINEER  ·  SOFTWARE DEVELOPER</text>
-    <text x="62" y="186" fill="#ffffff" font-size="88" font-weight="700" letter-spacing="-3">Sonpaorong M.</text>
-    <text x="64" y="232" fill="#EBECEE" font-size="27" font-weight="500">GraphRAG  ·  agent memory  ·  production LLM systems</text>
-    <rect x="64" y="258" width="470" height="38" rx="19" fill="#C4E326"/>
-    <text x="84" y="283" fill="#3D3D3D" font-size="18" font-weight="700">Context is for thinking. Memory is for later.</text>
+    <text x="64" y="116" fill="#C4E326" font-size="17" font-weight="700" letter-spacing="3">AI ENGINEER  ·  SOFTWARE DEVELOPER</text>
+    <text x="62" y="200" fill="#ffffff" font-size="88" font-weight="700" letter-spacing="-3">Sonpaorong M.</text>
+    <text x="64" y="246" fill="#EBECEE" font-size="27" font-weight="500">AI systems, from the agent loop to the GPU</text>
   </g>
 
   <!-- knowledge-graph motif: a hub with five connected nodes -->
