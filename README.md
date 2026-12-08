@@ -45,16 +45,6 @@ What I've built at each layer, and what I'm learning next:
 
 I write about how an agent harness controls the context a model sees, and why that decides reliability: context as a compounding cost, short- and long-term memory, and retrieval that pulls the right context instead of more noise. Animated diagrams and posts are on [LinkedIn](https://www.linkedin.com/in/sonpaorong-m/) and the [blog](https://sonpaorong-m.vercel.app/blog).
 
-## Tech stack
-
-| | |
-| :--- | :--- |
-| **Languages** | <img src="https://img.shields.io/badge/Python-2e2e2e?style=flat-square&logo=python&logoColor=C4E326" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-2e2e2e?style=flat-square&logo=typescript&logoColor=C4E326" alt="TypeScript"/> <img src="https://img.shields.io/badge/C%2B%2B-2e2e2e?style=flat-square&logo=cplusplus&logoColor=C4E326" alt="C++"/> <img src="https://img.shields.io/badge/C%23-2e2e2e?style=flat-square&logo=c-sharp&logoColor=C4E326" alt="C#"/> |
-| **AI and retrieval** | <img src="https://img.shields.io/badge/Claude-2e2e2e?style=flat-square&logo=claude&logoColor=C4E326" alt="Claude"/> <img src="https://img.shields.io/badge/Ollama-2e2e2e?style=flat-square&logo=ollama&logoColor=C4E326" alt="Ollama"/> <img src="https://img.shields.io/badge/vLLM-2e2e2e?style=flat-square" alt="vLLM"/> <img src="https://img.shields.io/badge/Hugging%20Face-2e2e2e?style=flat-square&logo=huggingface&logoColor=C4E326" alt="Hugging Face"/> <img src="https://img.shields.io/badge/LangChain-2e2e2e?style=flat-square&logo=langchain&logoColor=C4E326" alt="LangChain"/> <img src="https://img.shields.io/badge/Neo4j-2e2e2e?style=flat-square&logo=neo4j&logoColor=C4E326" alt="Neo4j"/> |
-| **Backend and data** | <img src="https://img.shields.io/badge/FastAPI-2e2e2e?style=flat-square&logo=fastapi&logoColor=C4E326" alt="FastAPI"/> <img src="https://img.shields.io/badge/.NET-2e2e2e?style=flat-square&logo=dotnet&logoColor=C4E326" alt=".NET"/> <img src="https://img.shields.io/badge/PostgreSQL-2e2e2e?style=flat-square&logo=postgresql&logoColor=C4E326" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-2e2e2e?style=flat-square&logo=mongodb&logoColor=C4E326" alt="MongoDB"/> |
-| **Frontend and apps** | <img src="https://img.shields.io/badge/Next.js-2e2e2e?style=flat-square&logo=nextdotjs&logoColor=C4E326" alt="Next.js"/> <img src="https://img.shields.io/badge/Flutter-2e2e2e?style=flat-square&logo=flutter&logoColor=C4E326" alt="Flutter"/> |
-| **Cloud and deploy** | <img src="https://img.shields.io/badge/Docker-2e2e2e?style=flat-square&logo=docker&logoColor=C4E326" alt="Docker"/> <img src="https://img.shields.io/badge/AWS-2e2e2e?style=flat-square&logo=amazonwebservices&logoColor=C4E326" alt="AWS"/> <img src="https://img.shields.io/badge/Vercel-2e2e2e?style=flat-square&logo=vercel&logoColor=C4E326" alt="Vercel"/> |
-
 ## Education
 
 - B.S. Computer Science, Angelo State University
