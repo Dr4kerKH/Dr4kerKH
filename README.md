@@ -1,14 +1,10 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Sonpaorong M. — AI Engineer and Software Developer. AI systems, from the agent loop to the GPU." width="100%">
-</p>
+I build AI systems that hold up in production, and I care about the whole path: what context an agent sees, how that context is retrieved, and how fast the model behind it can serve it. My work spans GraphRAG over knowledge graphs, LLM pipelines with guardrails and validated structured output, and self-hosted inference on vLLM. Currently a Software Developer (AI/LLM systems), building AI-native tools on locally hosted models.
 
 <p align="center">
   <a href="https://sonpaorong-m.vercel.app/"><img src="assets/badge-portfolio.svg" alt="Portfolio" height="40"></a>&nbsp;
   <a href="https://sonpaorong-m.vercel.app/blog"><img src="assets/badge-blog.svg" alt="Blog" height="40"></a>&nbsp;
   <a href="https://www.linkedin.com/in/sonpaorong-m/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="40"></a>
 </p>
-
-I build AI systems that hold up in production, and I care about the whole path: what context an agent sees, how that context is retrieved, and how fast the model behind it can serve it. My work spans GraphRAG over knowledge graphs, LLM pipelines with guardrails and validated structured output, and self-hosted inference on vLLM. Currently a Software Developer (AI/LLM systems), building AI-native tools on locally hosted models.
 
 ## What I work on
 
@@ -40,10 +36,6 @@ What I've built at each layer, and what I'm learning next:
 | **Retrieval** | GraphRAG on Neo4j fusing BM25, vector search and graph traversal, with retrieval evaluation | Reranking and evaluation that measures what the model actually received |
 | **Inference serving** | Ollama to vLLM migration; quantized models (NVFP4, AWQ, W8A8) benchmarked for TTFT, TPOT and throughput; concurrency sweeps and KV-cache tuning | Continuous batching and PagedAttention internals, prefill and decode scheduling |
 | **GPU compute** | Single-GPU sizing: VRAM split between weights and KV cache on an 8 GB card | Tensor and pipeline parallelism, splitting layers across GPUs, cluster serving |
-
-## Writing and diagrams
-
-I write about how an agent harness controls the context a model sees, and why that decides reliability: context as a compounding cost, short- and long-term memory, and retrieval that pulls the right context instead of more noise. Animated diagrams and posts are on [LinkedIn](https://www.linkedin.com/in/sonpaorong-m/) and the [blog](https://sonpaorong-m.vercel.app/blog).
 
 ## Education
 
